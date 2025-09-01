@@ -1,0 +1,30 @@
+{
+  "id": 3,
+  "titulo": "O Hobbit",
+  "isbn": "978-8595084742",
+  "ano_publicacao": 1937,
+  "autor_id": 3,
+  "disponivel": true,
+  "_links": [
+    {
+      "rel": "self",
+      "href": "/livros/3",
+      "method": "GET"
+    },
+    {
+      "rel": "update",
+      "href": "/livros/3",
+      "method": "PUT"
+    },
+    {
+      "rel": "delete",
+      "href": "/livros/3",
+      "method": "DELETE"
+    },
+    {
+      "rel": "emprestar",
+      "href": "/emprestimos",
+      "method": "POST"
+    }
+  ]
+}
